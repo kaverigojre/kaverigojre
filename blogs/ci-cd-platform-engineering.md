@@ -1,6 +1,6 @@
 # CI/CD Is Not Enough: The Evolution from DevOps to Platform Engineering
 
-**Author:** Kaveri Gojare  
+**Author:** Kaveri Gojare (kaveri Gojre/ Kaveri Patil)
 **Category:** DevOps | Cloud Engineering | Platform Engineering  
 **Reading time:** 5–6 minutes
 
