@@ -1,0 +1,95 @@
+# CI/CD Is Not Enough: The Evolution from DevOps to Platform Engineering
+
+The way we build and deploy software has changed significantly over the years.
+
+We started with manual deployments, moved towards automation, adopted CI/CD pipelines, embraced cloud infrastructure, and eventually moved into containerization and orchestration.
+
+But here is an interesting question:
+
+**Is having an automated CI/CD pipeline enough to build a reliable software delivery ecosystem?**
+
+I believe the answer is no.
+
+## 1. Automation is only the beginning
+
+CI/CD has transformed software delivery.
+
+Tools such as Azure DevOps and GitHub Actions allow engineering teams to automate:
+
+- Build and release processes.
+- Infrastructure deployments.
+- Application configuration.
+- Testing and validation.
+- Environment-specific deployments.
+
+However, automation alone does not guarantee reliability.
+
+A successful deployment does not necessarily mean a healthy application.
+
+We also need to consider security, scalability, availability, monitoring and recovery.
+
+## 2. The shift towards Platform Engineering
+
+Platform Engineering takes automation a step further.
+
+Instead of simply creating deployment pipelines, engineering teams build reusable capabilities that help developers deliver software consistently.
+
+Think about:
+
+- Infrastructure as Code using Terraform.
+- Standardized CI/CD templates.
+- Container platforms using Docker and Kubernetes.
+- Centralized secrets and access management.
+- Self-service deployment capabilities.
+- Standardized monitoring and observability.
+
+The objective is simple: reduce operational complexity while improving developer productivity.
+
+## 3. Reliability must be part of the design
+
+This is where Site Reliability Engineering (SRE) becomes important.
+
+A mature engineering ecosystem should consider:
+
+- Service Level Objectives (SLOs).
+- Application and infrastructure monitoring.
+- Centralized logging and tracing.
+- Automated incident detection.
+- Disaster recovery strategies.
+- Deployment rollback mechanisms.
+
+Reliability should not be something we investigate only after production incidents.
+
+It should be designed into the system.
+
+## 4. What happens when AI enters the picture?
+
+AI is changing the infrastructure landscape.
+
+As organizations move AI applications from experimentation into production, infrastructure teams must think about more than application availability.
+
+They must also consider:
+
+- GPU and compute resource utilization.
+- Infrastructure scalability.
+- Model and application observability.
+- Security and governance.
+- Performance and operational costs.
+
+This makes the relationship between DevOps, Platform Engineering, SRE and AI infrastructure increasingly important.
+
+## 5. My perspective
+
+Working with cloud infrastructure and DevOps technologies has made me increasingly interested in the bigger engineering picture.
+
+I believe the future belongs to engineers who understand not just how to deploy applications, but how to build, operate, secure and scale the platforms behind them.
+
+Learning individual tools is important.
+
+Understanding how those tools work together to solve engineering problems is even more important.
+
+**The future of DevOps is not just faster deployments. It is building reliable, scalable and intelligent engineering platforms.**
+
+What do you think? Is Platform Engineering the natural evolution of DevOps, or is it a separate discipline?
+
+#DevOps #Azure #PlatformEngineering #SRE #CloudComputing #Kubernetes #Terraform #AIInfrastructure #GitHubActions
